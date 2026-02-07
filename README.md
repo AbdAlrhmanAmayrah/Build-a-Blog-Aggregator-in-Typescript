@@ -1,9 +1,36 @@
-# Gator RSS Aggregator
+# How to Run the CLI
+To run this project on your local machine, follow these steps:
 
-A command-line RSS feed aggregator built with TypeScript and PostgreSQL.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/AbdAlrhmanAmayrah/Build-a-Blog-Aggregator-in-Typescript.git
+   ```
 
-## Prerequisites
+2. Navigate to the project directory:
+   ```bash
+   cd Build-a-Blog-Aggregator-in-Typescript
+   ```
 
-- Node.js (v18+)
-- PostgreSQL (v12+)
-- npm
+3. Install the necessary dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Run the application:
+   ```bash
+   npm start
+   ```
+
+## Setting up the Config File
+1. Copy the `config.example.json` to `config.json`:
+   ```bash
+   cp config.example.json config.json
+   ```
+
+2. Edit the `config.json` file with your API keys or settings.
+
+3. Run the program:
+   ```bash
+   node app.js
+   ```
+
